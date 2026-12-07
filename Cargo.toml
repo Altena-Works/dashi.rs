@@ -1,0 +1,17 @@
+[package]
+name = "dashi"
+version = "1.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Zero-dependency pure-Rust SIMD inference engine for Combu IME Q8_0 GGUF models"
+repository = "https://github.com/Altena-Works/dashi.rs"
+homepage = "https://huggingface.co/4ltena/combu-v2-1.32M"
+
+[workspace]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
